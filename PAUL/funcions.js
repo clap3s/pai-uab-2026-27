@@ -150,3 +150,110 @@
 // for (let i = 0; i < resultat.length; i++) {
 //     console.log("Paraules de " + (i + 1) + " lletres: " + resultat[i]);
 // }
+
+//SEGON FULL
+
+// 19.1.- Crea una funció que rebi un nombre i retorni aquest nombre elevat al quadrat.
+
+// function quadrat(num) {
+//     return num * num;
+// }
+
+// let numero = Number(prompt("Introdueix un nombre:"));
+// console.log("El nombre al quadrat és: " + quadrat(numero));
+
+
+// 19.2.- Crea una funció que rebi un nombre i retorni aquest nombre elevat al cub.
+
+// function cub(num) {
+//     return num * num * num;
+// }
+
+// let numero2 = Number(prompt("Introdueix un nombre:"));
+// console.log("El nombre al cub és: " + cub(numero2));
+
+
+// 19.3.- Crea una funció que rebi dos nombres i retorni el primer nombre elevat al segon.
+
+// function potencia(num1, num2) {
+//     return num1 ** num2;
+// }
+
+// let base = Number(prompt("Introdueix la base:"));
+// let exponent = Number(prompt("Introdueix l'exponent:"));
+
+// console.log("El resultat és: " + potencia(base, exponent));
+
+
+// 19.4.- Crea una funció que donat un valor en milles retorni la seva equivalència en metres. 1 milla = 1852 metres.
+
+// function millesAMetres(milles) {
+//     return milles * 1852;
+// }
+
+// let milles = Number(prompt("Introdueix les milles:"));
+
+// console.log("L'equivalència en metres és: " + millesAMetres(milles));
+
+
+// 19.5.- Crea una funció que, donat un nombre del 0 al 10, retorni una cadena de caràcters amb el nom del nombre donat.
+
+// function nomNombre(num) {
+//     let nombres = ["zero", "un", "dos", "tres", "quatre", "cinc", "sis", "set", "vuit", "nou", "deu"];
+
+//     return nombres[num];
+// }
+
+// let numero3 = Number(prompt("Introdueix un nombre del 0 al 10:"));
+
+// console.log("El nombre escrit és: " + nomNombre(numero3));
+
+
+// 19.6.- Crea una funció que, rebut un nombre de segons, retorni una cadena de caràcters on es digui quantes hores, minuts i segons són.
+
+// function convertirTemps(segons) {
+//     let hores = Math.floor(segons / 3600);
+//     let minuts = Math.floor((segons % 3600) / 60);
+//     let segonsRestants = segons % 60;
+
+//     return hores + " hores, " + minuts + " minuts i " + segonsRestants + " segons";
+// }
+
+// let segons = Number(prompt("Introdueix el nombre de segons:"));
+
+// console.log(convertirTemps(segons));
+
+
+// 19.7.- Fer una funció que, donades les hores treballades en una setmana i el salari brut per hora, calculi el seu salari. Si les hores treballades són més de 40, les hores sobreres es pagaran un 50% més cares que una hora normal.
+
+// function calcularSalari(hores, salariHora) {
+//     let salari;
+
+//     if (hores <= 40) {
+//         salari = hores * salariHora;
+//     } else {
+//         salari = 40 * salariHora + (hores - 40) * salariHora * 1.5;
+//     }
+
+//     return salari;
+// }
+
+// let hores = Number(prompt("Introdueix les hores treballades:"));
+// let salariHora = Number(prompt("Introdueix el salari brut per hora:"));
+
+// console.log("El salari total és: " + calcularSalari(hores, salariHora) + " euros");
+
+
+// 19.8.- Fer una funció que, donat un any, retorni si és de traspàs o no. Un any és de traspàs si és divisible per 4 i no per 100, però sí si és divisible per 400. El valor retornat per la funció haurà de ser un valor booleà.
+
+// function esDeTraspas(any) {
+//     if (any % 400 == 0 || (any % 4 == 0 && any % 100 != 0)) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
+
+// let any = Number(prompt("Introdueix un any:"));
+
+// console.log("És de traspàs? " + esDeTraspas(any));
