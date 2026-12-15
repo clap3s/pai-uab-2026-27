@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formularis i JavaScript</title>
+  <script src="forms.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Formularis i JavaScript</h1>
+    <h2>6.2 i 6.3 · Lectura de camps i validació</h2>
+    <form id="dades">
+      <fieldset>
+        <legend>i. Dades personals</legend>
+        <label>Nom <input name="nom"></label>
+        <label>Cognoms <input name="cognoms"></label>
+        <label>Correu electrònic <input name="correu" autofocus></label>
+        <button>Envia</button>
+      </fieldset>
+    </form>
+    <p id="missatge" role="status"></p>
+    <form id="torn">
+      <fieldset>
+        <legend>ii. Tria un torn</legend>
+        <label><input type="radio" name="torn" value="Matí"> Matí</label>
+        <label><input type="radio" name="torn" value="Tarda"> Tarda</label>
+        <button>Mostra el torn</button>
+      </fieldset>
+    </form>
+    <form id="activitats">
+      <fieldset>
+        <legend>iii. Tria les activitats</legend>
+        <label><input type="checkbox" name="activitat" value="Lectura"> Lectura</label>
+        <label><input type="checkbox" name="activitat" value="Música"> Música</label>
+        <label><input type="checkbox" name="activitat" value="Esport"> Esport</label>
+        <button>Mostra les activitats</button>
+      </fieldset>
+    </form>
+    <form id="llista">
+      <fieldset>
+        <legend>iv. Llista desplegable</legend>
+        <label>Color
+          <select name="color">
+            <option>Blau</option>
+            <option>Verd</option>
+            <option>Vermell</option>
+          </select>
+        </label>
+        <button>Mostra el tercer valor</button>
+      </fieldset>
+    </form>
+    <h2>6.4 · Mostrar i ocultar un paràgraf</h2>
+    <a id="commuta" href="#paragraf" aria-controls="paragraf" aria-expanded="true">JavaScript</a>
+    <p id="paragraf">Amb JavaScript podem canviar el contingut d’una pàgina sense tornar-la a carregar.</p>
+  </main>
+</body>
+</html>
